@@ -22,18 +22,18 @@
 <path d="M700 166 H502" stroke="#39d353" stroke-width="5" stroke-linecap="round" filter="url(#green-glow)"/>
 <path d="M700 166 H718" stroke="#39d353" stroke-width="5" stroke-linecap="round" filter="url(#green-glow)"/>
 <path d="M700 166 V158" stroke="#39d353" stroke-width="5" stroke-linecap="round" filter="url(#green-glow)"/>
-<path d="M700 166 V178" stroke="#39d353" stroke-width="5" stroke-linecap="round" filter="url(#green-glow)"/>
+<path d="M700 166 V179" stroke="#39d353" stroke-width="5" stroke-linecap="round" filter="url(#green-glow)"/>
 <circle cx="700" cy="166" r="8" fill="#e6edf3" stroke="#39d353" stroke-width="4"/>
 <circle cx="502" cy="166" r="6" fill="#39d353"/>
 <circle cx="718" cy="166" r="6" fill="#39d353"/>
 <circle cx="700" cy="158" r="6" fill="#39d353"/>
-<circle cx="700" cy="178" r="6" fill="#39d353"/>
+<circle cx="700" cy="179" r="6" fill="#39d353"/>
 <text x="700" y="62" text-anchor="middle" class="mono" font-size="18" fill="#b8c0cc">Code reviews</text>
 <text x="700" y="84" text-anchor="middle" class="mono" font-size="14" fill="#8b949e">1% · 6</text>
 <text x="1030" y="160" text-anchor="start" class="mono" font-size="18" fill="#b8c0cc">Issues</text>
 <text x="1030" y="184" text-anchor="start" class="mono" font-size="14" fill="#8b949e">7% · 76</text>
 <text x="700" y="292" text-anchor="middle" class="mono" font-size="18" fill="#b8c0cc">Pull requests</text>
-<text x="700" y="314" text-anchor="middle" class="mono" font-size="14" fill="#8b949e">13% · 147</text>
+<text x="700" y="314" text-anchor="middle" class="mono" font-size="14" fill="#8b949e">14% · 149</text>
 <text x="370" y="160" text-anchor="end" class="mono" font-size="18" fill="#b8c0cc">Commits</text>
 <text x="370" y="184" text-anchor="end" class="mono" font-size="14" fill="#8b949e">79% · 872</text>
 </svg>
